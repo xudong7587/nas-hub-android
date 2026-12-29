@@ -1,0 +1,17 @@
+[
+  {
+    "tag_name": "android-14",
+    "draft": false,
+    "prerelease": true,
+    "body": "新增 GitHub 自动更新，支持手动检查和关闭自动更新。\n非计费网络下自动下载，安装前校验完整性、版本和签名。\n已有用户可直接覆盖安装，保留平台连接和桌面小组件。",
+    "assets": [
+      {
+        "name": "nas-hub-0.4.10-test.apk",
+        "state": "uploaded",
+        "size": 2295724,
+        "digest": "sha256:db0eee5831a99d3e58b2c7be93dbc4bf341f7fac09db7fead0c1e24e945aeca9",
+        "browser_download_url": "https://github.com/xudong7587/nas-hub-android/releases/download/android-14/nas-hub-0.4.10-test.apk"
+      }
+    ]
+  }
+]
